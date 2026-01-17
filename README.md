@@ -179,6 +179,3 @@ This project was created as part of an internship application.
 - Design inspired by modern SaaS applications
 - SQLite for lightweight database management
 
----
-
-**Built with ❤️ for [Company Name] Internship Program**
