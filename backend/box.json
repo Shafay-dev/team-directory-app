@@ -1,0 +1,8 @@
+{
+    "dependencies":{
+        "sqlite-jdbc-3.45.1.0":"jar:https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/3.45.1.0/sqlite-jdbc-3.45.1.0.jar"
+    },
+    "installPaths":{
+        "sqlite-jdbc-3.45.1.0":"lib/sqlite-jdbc-3.45.1.0/"
+    }
+}

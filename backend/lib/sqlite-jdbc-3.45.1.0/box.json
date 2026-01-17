@@ -1,0 +1,7 @@
+{
+    "location":"jar:https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/3.45.1.0/sqlite-jdbc-3.45.1.0.jar",
+    "name":"sqlite-jdbc-3.45.1.0.jar",
+    "slug":"sqlite-jdbc-3.45.1.0",
+    "type":"jars",
+    "version":"5.1.0"
+}
