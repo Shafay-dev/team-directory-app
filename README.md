@@ -165,9 +165,9 @@ Creates optimized production build in `frontend/dist/`
 
 ## 👨‍💻 Developer
 
-**Muhammad [Your Last Name]**
-- Email: [your-email@example.com]
-- GitHub: [your-github-username]
+**Muhammad Shafay**
+- Email: mshafay2000@gmail.com
+- GitHub: Shafay-dev
 
 ## 📄 License
 
